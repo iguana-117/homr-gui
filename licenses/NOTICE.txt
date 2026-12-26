@@ -1,0 +1,12 @@
+homr GUI
+
+Uses homr (https://github.com/liebharc/homr), licensed under AGPL-3.0.
+homr non è incluso in questo programma: viene scaricato da PyPI al primo uso.
+I modelli di homr sono distribuiti con licenza CC BY-SA 4.0.
+
+Componenti inclusi:
+- uv (https://github.com/astral-sh/uv), MIT oppure Apache-2.0
+- pypdfium2 (https://github.com/pypdfium2-team/pypdfium2), Apache-2.0 oppure BSD-3-Clause
+- PDFium (https://pdfium.googlesource.com/pdfium/), BSD-3-Clause / Apache-2.0
+- Pillow (https://python-pillow.org), MIT-CMU
+- Python e Tcl/Tk, con le rispettive licenze

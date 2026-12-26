@@ -1,0 +1,20 @@
+[project]
+name = "homr-gui"
+version = "0.1.0"
+description = "Finestra per trasformare spartiti PDF in MusicXML con homr"
+requires-python = ">=3.12,<3.13"
+dependencies = ["pillow>=12", "pypdfium2>=5,<6"]
+
+[project.gui-scripts]
+homr-gui = "homr_gui.app:main"
+
+[dependency-groups]
+# uv arriva da PyPI: build.ps1 include quell'uv.exe nell'eseguibile.
+dev = ["pyinstaller>=6.16", "pytest>=8", "uv==0.14.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
