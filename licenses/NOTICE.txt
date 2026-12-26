@@ -1,4 +1,8 @@
 homr GUI
+Copyright (C) 2026 iguana-117
+
+Licenza: GNU General Public License, versione 3 o successiva (file LICENSE).
+Codice sorgente: https://github.com/iguana-117/homr-gui
 
 Uses homr (https://github.com/liebharc/homr), licensed under AGPL-3.0.
 homr non è incluso in questo programma: viene scaricato da PyPI al primo uso.

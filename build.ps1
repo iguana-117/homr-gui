@@ -14,8 +14,10 @@ uv run pyinstaller --noconfirm --clean --onefile --windowed --name homr-gui `
     --paths src `
     --add-binary "$uvExe;." `
     --add-data 'licenses;licenses' `
+    --add-data 'LICENSE;licenses' `
     --copy-metadata pypdfium2 `
     --copy-metadata uv `
+    --copy-metadata pillow `
     src/homr_gui/__main__.py
 if ($LASTEXITCODE) { throw 'PyInstaller non riuscito' }
 

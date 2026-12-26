@@ -14,6 +14,11 @@ TITLE = "homr GUI"
 DOWNLOAD_SIZE = {engine.CUDA: "circa 2,5 GB", engine.CPU: "circa 500 MB"}
 ABOUT = f"""homr GUI {__version__}
 Trasforma spartiti PDF in MusicXML.
+https://github.com/iguana-117/homr-gui
+
+Copyright © 2026 iguana-117
+Software libero con licenza GPL-3.0 o successiva, SENZA ALCUNA GARANZIA.
+Testo della licenza: https://www.gnu.org/licenses/gpl-3.0.html
 
 Uses homr (https://github.com/liebharc/homr), licensed under AGPL-3.0
 Modelli di homr: CC BY-SA 4.0

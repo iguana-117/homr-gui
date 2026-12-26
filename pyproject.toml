@@ -2,6 +2,8 @@
 name = "homr-gui"
 version = "0.1.0"
 description = "Finestra per trasformare spartiti PDF in MusicXML con homr"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.13"
 dependencies = ["pillow>=12", "pypdfium2>=5,<6"]
 

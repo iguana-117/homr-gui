@@ -2,6 +2,8 @@
 
 Una finestra per trasformare spartiti PDF in MusicXML con [homr](https://github.com/liebharc/homr), con GPU NVIDIA (CUDA) o solo CPU. Windows a 64 bit.
 
+Scarica `homr-gui.exe` dalle [Release](https://github.com/iguana-117/homr-gui/releases/latest).
+
 ## Uso
 
 1. Apri `homr-gui.exe`. Non servono Python, uv o mutool.
@@ -29,5 +31,7 @@ La versione di homr è `HOMR_VERSION` in `src/homr_gui/engine.py`. Cambiandola, 
 `HOMR_GUI_HOME` cambia la cartella dei componenti, utile per le prove.
 
 ## Licenze
+
+homr GUI è software libero con licenza [GPL-3.0 o successiva](LICENSE).
 
 Uses homr (https://github.com/liebharc/homr), licensed under AGPL-3.0. Vedi [licenses/NOTICE.txt](licenses/NOTICE.txt).
